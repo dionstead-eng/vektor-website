@@ -15,9 +15,9 @@ window.vektorContent = {
     { name: "Shotgun", detail: "A fast, rewarding discipline with plenty to learn at every level.", image: "assets/slider-shotgun.jpg", tag: "Club match" }
   ],
   events: [
-    { date: "Next club date", name: "Handgun club shoot", detail: "Check the current calendar and registration details before making plans.", link: "https://practiscore.com/", label: "View registration ↗" },
-    { date: "Next club date", name: "Rifle / PCC club shoot", detail: "Event dates and match information are shared with registered participants.", link: "https://practiscore.com/", label: "View registration ↗" },
-    { date: "Next club date", name: "Shotgun club shoot", detail: "Visitors should contact club management before attending a shoot.", link: "https://practiscore.com/", label: "View registration ↗" }
+    { date: "Next club date", name: "Handgun club shoot", detail: "Check the current calendar and registration details before making plans.", link: "https://practiscore.com/clubs/vektor-shooting-club/calendar", label: "View registration ↗" },
+    { date: "Next club date", name: "Rifle / PCC club shoot", detail: "Event dates and match information are shared with registered participants.", link: "https://practiscore.com/clubs/vektor-shooting-club/calendar", label: "View registration ↗" },
+    { date: "Next club date", name: "Shotgun club shoot", detail: "Visitors should contact club management before attending a shoot.", link: "https://practiscore.com/clubs/vektor-shooting-club/calendar", label: "View registration ↗" }
   ],
   results: [
     { name: "Handgun results", period: "Latest club match", link: "#contact" },
