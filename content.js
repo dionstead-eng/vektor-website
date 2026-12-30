@@ -20,9 +20,9 @@ window.vektorContent = {
     { date: "Next club date", name: "Shotgun club shoot", detail: "Visitors should contact club management before attending a shoot.", link: "https://practiscore.com/clubs/vektor-shooting-club/calendar?showregistrationevents=false", label: "View registration ↗" }
   ],
   results: [
-    { name: "Handgun results", period: "Latest club match", link: "#contact" },
-    { name: "Rifle & PCC results", period: "Latest club match", link: "#contact" },
-    { name: "Shotgun results", period: "Latest club match", link: "#contact" }
+    { name: "Handgun results", period: "Latest club match", link: "https://practiscore.com/clubs/vektor-shooting-club/results" },
+    { name: "Rifle & PCC results", period: "Latest club match", link: "https://practiscore.com/clubs/vektor-shooting-club/results" },
+    { name: "Shotgun results", period: "Latest club match", link: "https://practiscore.com/clubs/vektor-shooting-club/results" }
   ],
   contact: {
     email: "admin@vektor.co.za",
